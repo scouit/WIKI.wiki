@@ -15,3 +15,7 @@
 |김태완|[ipiyou](https://github.com/ipiyou)|
 |조상현|[nocaplazy](https://github.com/nocaplazy)|
 
+- 사이드바 편집을 들어간후 자신이 작성했던 제목과 링크를 작성해 줍니다.
+
+![image](https://user-images.githubusercontent.com/82878304/224461466-b375f030-3bb4-4ee3-9f6f-fe71e626d353.png)
+

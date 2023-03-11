@@ -18,4 +18,6 @@
 #### 2. 사이드바 편집을 들어간후 자신이 작성했던 제목과 링크를 작성해 줍니다.
 
 ![image](https://user-images.githubusercontent.com/82878304/224461499-7c4b2404-53f0-4976-a2d8-37cfc14dca8f.png)
+![image](https://user-images.githubusercontent.com/82878304/224461548-b84fc591-5fde-4988-bbac-df0bdbfb5c9c.png)
+
 
